@@ -4,4 +4,4 @@ The archive directory has all my solutions sorted by rating. You can find the li
 I generally comment my throughts while solving the problems. So, you can see my thought process there.
 
 ## assiut
-This folder contains the solutions to the contests and sheets from "ICPC Assiut University Community" sorted by sheets and contests. The group link is (ICPC Assiut University Community)[https://codeforces.com/group/MWSDmqGsZm/contests].
+This folder contains the solutions to the contests and sheets from "ICPC Assiut University Community" sorted by sheets and contests. The group link is [ICPC Assiut University Community](https://codeforces.com/group/MWSDmqGsZm/contests).
